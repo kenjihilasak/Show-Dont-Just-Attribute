@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+# for code/ (attribution pipeline)
+torch
+transformers
+shap
+lxt
+spacy
+simalign
+matplotlib
