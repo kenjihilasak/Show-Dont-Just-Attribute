@@ -93,7 +93,7 @@ pip install git+https://github.com/Nouran-Khallaf/To-Predict-or-Not-to-Predict.g
 ```bibtex
 @misc{hilasaca-etal-2026-show,
   title  = {Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits},
-  author = {Hilasaca, Luis Kenji and Khallaf, Nouran and Sharoff, Serge},
+  author = {Hilasaca, Kenji and Khallaf, Nouran and Sharoff, Serge},
   year   = {2026}
 }
 ```
